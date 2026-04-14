@@ -1,9 +1,9 @@
+use crate::mapa::Mapa;
+
+
 mod lugar;
-mod entidad;
-mod mapa;
-pub mod objeto;
-pub mod render;
+pub mod mapa;
 
 fn main() {
-    println!("Hello, world!");
+    println!("{:?}",Mapa::new(80, 80,20));
 }

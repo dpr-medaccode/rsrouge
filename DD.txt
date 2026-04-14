@@ -1,0 +1,4 @@
+rsrouge
+
+es un rougelike relativamente simple hecho en rust
+
